@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Chameleon Game</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" href="/favicon.png">
+</head>
+<body>
+  <div id="menu">
+    <input id="nameInput" placeholder="Your name" />
+    <button id="createBtn">Create Room</button>
+    <br><br><br>
+    <input id="roomInput" placeholder="Room Code" />
+    <button id="joinBtn">Join Room</button>
+  </div>
+
+  <div id="game" hidden>
+    <h2 id="roomCode"></h2>
+    <h3 id="startingPlayer"></h3>
+
+    <div id="roleDisplay"></div>
+
+    <div id="modeWrapper">
+        <label for="modeSelect">Game Mode</label>
+        <select id="modeSelect" disabled>
+            <option value="grid">Grid Cell</option>
+            <option value="word">Word Category</option>
+        </select>
+    </div>
+
+    <button id="startRoundBtn" hidden>Start Round</button>
+
+    <ul id="players"></ul>
+  </div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="client.js"></script>
+</body>
+</html>
